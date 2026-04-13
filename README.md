@@ -1,15 +1,16 @@
 🎬 Efeitos e Animações com jQuery
 
-Este projeto foi criado com o objetivo de estudar e praticar efeitos e animações utilizando jQuery, explorando interações simples e encadeamento de funções.
+Projeto simples desenvolvido para estudar efeitos e animações utilizando jQuery, focando em interações básicas e compreensão da lógica por trás das animações.
 
 📚 Conceitos abordados
-fadeOut() → desaparecimento suave de elementos
-fadeIn() → reaparecimento suave
-slideToggle() → efeito de abrir/fechar
-Eventos de clique (click)
-Funções de callback
+fadeOut() → desaparecimento suave
+fadeIn() → aparecimento suave
+slideToggle() → abrir/fechar elemento
+Evento de clique (click)
+Callback (função após animação)
 Encadeamento de animações
-🧠 Código estudado
+
+💻 Código
 $(function(){
 
     /*
@@ -25,54 +26,40 @@ $(function(){
     });
 
 });
-🔍 Explicação passo a passo
-🟦 1. Estrutura principal
-$(function(){ ... });
-Garante que o código só execute quando o DOM estiver carregado.
-Equivalente ao document.ready.
-🟦 2. Animação encadeada (comentada no código)
-$('.box1').fadeOut(2000,function(){
-    $('.box2').fadeIn(1000,function(){
-        console.log("Terminamos nossa animação!");
-    });
-});
-O que acontece aqui:
+
+🔍 Explicação
+📌 1. $(function(){})
+
+Executa o código apenas quando o HTML estiver completamente carregado.
+
+📌 2. fadeOut + fadeIn (com callback)
 .box1 desaparece em 2 segundos
-Depois disso, .box2 aparece em 1 segundo
-Ao final, uma mensagem é exibida no console
+Depois .box2 aparece em 1 segundo
+Ao final, exibe mensagem no console
 
-💡 Isso é chamado de callback — uma função que executa após a outra terminar.
+👉 Isso é um callback, ou seja, uma função executada após outra terminar.
 
-🟦 3. Evento de clique com animação
-$('.box1').click(function(){
-    $('.box2').slideToggle();
-});
-Comportamento:
-Ao clicar em .box1:
-.box2 abre ou fecha suavemente
+📌 3. Evento de clique
+Ao clicar na .box1, a .box2 abre ou fecha com efeito suave
 Se estiver visível → esconde
 Se estiver escondido → mostra
-🎯 Objetivo do projeto
+🎯 Objetivo
 
-Este estudo tem como foco:
+Aprender na prática:
 
-Entender como funcionam animações no jQuery
-Aprender a controlar eventos do usuário
-Criar interações visuais simples para interfaces web
-🚀 Possíveis melhorias
-
-Você pode evoluir esse projeto adicionando:
-
-Velocidades personalizadas (slow, fast)
-Efeitos combinados (fade + slide)
-Botões para controlar animações
-Animações com .animate()
-Integração com CSS para efeitos mais modernos
-🛠️ Tecnologias utilizadas
+Como funcionam animações no jQuery
+Como reagir a eventos do usuário
+Como criar interações simples para interfaces web
+🚀 Melhorias futuras
+Adicionar mais efeitos com .animate()
+Controlar velocidade das animações
+Criar botões para diferentes interações
+Combinar jQuery com CSS animations
+🛠️ Tecnologias
 HTML5
 CSS3
 JavaScript
 jQuery
 📌 Observação
 
-Este projeto faz parte do meu processo de aprendizado. A ideia é entender a lógica por trás das animações, e não apenas copiar código.
+Este projeto faz parte do meu aprendizado. O foco é entender a lógica das animações e melhorar minhas habilidades em JavaScript e jQuery.
