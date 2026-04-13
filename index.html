@@ -1,20 +1,72 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Estudo jQuery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Efeitos com jQuery</title>
 
-    <!-- jQuery CDN -->
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0f172a;
+            color: #fff;
+            text-align: center;
+            padding: 50px;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+        }
+
+        .box1, .box2 {
+            width: 200px;
+            height: 200px;
+            margin: 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .box1 {
+            background-color: #22c55e;
+        }
+
+        .box2 {
+            background-color: #3b82f6;
+            display: none;
+        }
+
+        .box1:hover {
+            transform: scale(1.05);
+        }
+
+        p {
+            margin-top: 20px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+    </style>
 </head>
 <body>
 
-    <h2>Teste de Eventos</h2>
+    <h1>🎬 Efeitos e Animações com jQuery</h1>
 
-    <input type="text" name="nome_pessoa" placeholder="Digite seu nome">
-    <input type="text" placeholder="Outro input">
+    <div class="box1">
+        Clique aqui
+    </div>
 
-    <script src="./js/func.js"></script>
+    <div class="box2">
+        Olá! 👋
+    </div>
+
+    <p>Clique no bloco verde para ver a animação.</p>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
 
 </body>
 </html>
